@@ -24,6 +24,7 @@ sudo snap install mekurin
 
 - x86_64(64 ビットの Intel・AMD)の Linux
 - glibc 2.39 以上のディストリビューション(Ubuntu 24.04 以降、Debian 13 以降、Fedora 40 以降、RHEL 10 以降など)
+- OpenGL ES のライブラリ(`libGLESv2.so.2`。Ubuntu は `libgles2`、Fedora は `libglvnd-gles`)と、AppImage を開くための `fusermount3`(`fuse3`)。デスクトップの環境にはたいてい最初から入っています。libfuse2 は要りません
 - 記録の書き出し・読み込みのファイルの画面には、xdg-desktop-portal を使います(GNOME・KDE などのデスクトップでは最初から動いています)
 
 ## 使い方
@@ -68,6 +69,7 @@ On Ubuntu, installing from the Snap Store is easier and keeps the app up to date
 
 - x86_64 Linux
 - glibc 2.39 or later (Ubuntu 24.04+, Debian 13+, Fedora 40+, RHEL 10+, and so on)
+- The OpenGL ES library (`libGLESv2.so.2`: `libgles2` on Ubuntu, `libglvnd-gles` on Fedora) and `fusermount3` (`fuse3`). Desktop systems usually have them. libfuse2 is not required
 - xdg-desktop-portal for the file dialogs used to export and import records (already running on GNOME, KDE, and most desktops)
 
 ### Usage
